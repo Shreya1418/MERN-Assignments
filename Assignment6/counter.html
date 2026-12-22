@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter Application</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-light">
+    <div class="container mt-5">
+        <div class="card main-card">
+            <h2 class="text-center fw-bold mb-4">
+                Counter Application
+            </h2>
+            <h1 id="count">0</h1>
+            <div class="buttons">
+                <button class="btn btn-danger" onclick="decrement()">-DEREMENT</button>
+                <button class="btn btn-success" onclick="increment()">+ INCREMENT</button>
+                <button class="btn btn-secondary" onclick="reset()">↻ RESET</button>
+
+            </div>
+
+        </div>
+        
+<div class="row mt-5 g-3 text-center">
+
+       <div class="col-md-4">
+        <div class="card p-3">
+            <h2 class="text-success" id="positve">0</h2>
+            <p>(Positive Value)</p>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-3">
+            <h2 class="text-danger" id="negative">0</h2>
+            <p>(Negative Value)</p>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-3">
+            <h2 class="text-dark" id="zero">0</h2>
+            <p>(Zero Value)</p>
+        </div>
+    </div>
+
+</div>
+
+    </div>
+    <script>
+
+        let count = 0;
+        function updateCounter() {
+            document.getElementById("count").innerHTML = count;
+
+            if (count > 0) {
+                document.getElementById("count").style.color = "green";
+            }
+
+            else if (count < 0) {
+                document.getElementById("count").style.color = "red";
+
+            }
+            else {
+                document.getElementById("count").style.color = "grey";
+
+            }
+
+            document.getElementById("positive").innerHTML = count > 0 ? count : 0;
+            document.getElementById("negative").innerHTML = count < 0 ? count : 0;
+            document.getElementById("zero").innerHTML = count = 0 ? count : 0;
+
+        }
+        function increment() {
+            count++;
+            updateCounter()
+        }
+        function decrement() {
+            count--;
+            updateCounter()
+        }
+        function reset() {
+            count = 0;
+            updateCounter()
+        }
+
+    </script>
+</body>
+
+</html>

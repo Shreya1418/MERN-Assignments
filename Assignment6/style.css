@@ -1,0 +1,50 @@
+body{
+    background-color: linen;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    max-width:850px;
+}
+
+.main-card{
+    background-color: white;
+    padding: 25px;
+    margin: 20px 0;
+    font-size: 60px;
+    border-radius: 12px;
+}
+
+#count{
+    background-color: #eee;
+    padding: 25px;
+    font-size: 60px;
+    border-radius: 12px;
+    text-align: center;
+}
+button{
+    padding: 12px 20px;
+    margin:5px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.stat-card{
+    background-color: white;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    border-radius: 12px;
+    box-shadow: 0px 3px 10px lightgoldenrodyellow;
+
+
+}
+.stat-card h4{
+    font-size: 35px;
+    font-weight: bold;
+
+}
+.card p {
+    font-size: 15px;
+    margin-bottom: 0;
+}
