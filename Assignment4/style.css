@@ -1,0 +1,223 @@
+/* Common CSS */
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #f4f4f4;
+}
+
+
+/* Header */
+
+header {
+    background-color: #142b50;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.logo img {
+    width: 70px;
+    height: 60px;
+}
+
+.title h2 {
+    margin: 5px;
+}
+
+.title p {
+    color: orange;
+}
+
+
+/* Navigation */
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+
+/* Home Page */
+
+.hero {
+    background-color: #7054a5;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 35px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+
+/* Buttons */
+
+.btn {
+    background-color: orange;
+    color: black;
+    padding: 10px 20px;
+    text-decoration: none;
+    display: inline-block;
+    margin: 10px;
+}
+
+
+/* Sections */
+
+.highlights {
+    text-align: center;
+    padding: 30px;
+}
+
+.about {
+    text-align: center;
+    padding: 30px;
+}
+
+.message {
+    background-color: lightblue;
+    text-align: center;
+    padding: 40px;
+}
+
+
+/* Page Heading */
+
+.page-title {
+    background-color: #7054a5;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+
+/* Cards */
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.card {
+    background-color: white;
+    width: 250px;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+    border: 1px solid lightgray;
+}
+
+.card h2 {
+    color: #142b50;
+}
+
+
+/* Forms */
+
+.form-section {
+    padding: 30px;
+}
+
+.myform {
+    background-color: white;
+    width: 80%;
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+}
+
+.myform h2 {
+    text-align: center;
+    color: #142b50;
+}
+
+.myform label {
+    display: block;
+    margin-top: 15px;
+}
+
+.myform input,
+.myform select,
+.myform textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+.myform button {
+    background-color: #142b50;
+    color: white;
+    padding: 10px;
+    width: 100%;
+    margin-top: 20px;
+    border: none;
+}
+
+.myform button:hover {
+    background-color: #7054a5;
+}
+
+
+/* Center Text */
+
+.center {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.center a {
+    color: blue;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #142b50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+
+
+@media screen and (max-width: 600px) {
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 80%;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+}
