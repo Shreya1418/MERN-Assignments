@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>TO_DO List</title>
+</head>
+
+<body>
+
+    <div class="container mt-5">
+        <div class="card main-card">
+
+            <h2>TO-Do List</h2>
+
+            <div class="input">
+                <input type="text" id="text-input" placeholder="Enter a Task...">
+
+                <button onclick="addTask()">+ ADD TASK</button>
+            </div>
+
+            <div class="count-box">
+                <h5>Completed: <span id="completed">0</span></h5>
+            </div>
+
+            <ul id="taskList"></ul>
+
+        </div>
+    </div>
+
+    <script>
+
+        let completed = 0;
+
+        function addTask() {
+
+            // Get input value
+            const task = document.getElementById("text-input").value;
+
+            // Check empty input
+            if (task.trim() === "") {
+                alert("Please Enter a Task");
+                return;
+            }
+
+            // Create list 
+            let li = document.createElement("li");
+
+          
+            let checkbox = document.createElement("input");
+            checkbox.type = "checkbox";
+           
+            let span = document.createElement("span");
+            span.innerHTML = task;
+
+           
+            checkbox.onclick = function () {
+
+                if (checkbox.checked) {
+                    completed++;
+                }
+                else {
+                    completed--;
+                }
+
+                document.getElementById("completed").innerHTML = completed;
+            };
+
+           
+            li.appendChild(checkbox);
+            li.appendChild(span);
+
+     
+            document.getElementById("taskList").appendChild(li);
+
+          
+            document.getElementById("text-input").value = "";
+
+        }
+
+    </script>
+
+</body>
+</html>
